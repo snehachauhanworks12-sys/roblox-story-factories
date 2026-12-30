@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roblox-story-factory"
+version = "0.1.0"
+description = "Generate narrated Roblox-inspired story videos and optionally upload them to YouTube."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "openai>=1.30.0",
+  "Pillow>=10.0.0",
+  "google-api-python-client>=2.127.0",
+  "google-auth>=2.29.0",
+  "google-auth-oauthlib>=1.2.0",
+]
+
+[project.scripts]
+roblox-story-factory = "roblox_story_factory.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
